@@ -7,6 +7,8 @@ The following UML class diagram shows that many templates for ADR capturing exis
   config:
     class:
       hideEmptyMembersBox: true
+    flowchart:
+      curve: linear
 ---
 classDiagram
   direction TB
