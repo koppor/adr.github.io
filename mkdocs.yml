@@ -27,6 +27,7 @@ theme:
         name: Light mode
 extra_javascript:
   - javascripts/mermaid-uml.js
+  - javascripts/header-home-link.js
 markdown_extensions:
   - tables
   - smarty
