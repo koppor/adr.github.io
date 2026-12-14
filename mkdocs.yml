@@ -25,6 +25,8 @@ theme:
       toggle:
         icon: material/brightness-4
         name: Light mode
+extra_css:
+  - stylesheets/extra.css
 extra_javascript:
   - javascripts/mermaid-uml.js
   - javascripts/header-home-link.js
